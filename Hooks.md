@@ -26,8 +26,8 @@
 	<li>Trig: When the engine state changes [Engine::setState]</li>
 	<li>Args: 
 		<ul>
-			1. [ENUM Engine:STATES](https://github.com/Aeomi/OpenSeas/wiki/Enums#engine-states-enginestates) : Previous state<br />
-			2. [ENUM Engine:STATES](https://github.com/Aeomi/OpenSeas/wiki/Enums#engine-states-enginestates) : New state
+			1. <a href="https://github.com/Aeomi/OpenSeas/wiki/Enums#engine-states-enginestates">ENUM Engine:STATES</a> : Previous state<br />
+			2. <a href="https://github.com/Aeomi/OpenSeas/wiki/Enums#engine-states-enginestates">ENUM Engine:STATES</a> : New state
 		</ul>
 	</li>
 </ul>
