@@ -1,0 +1,5 @@
+<p><b>Constant Enumerators defined within the Engine<b></p>
+
+* Engine States <code>[Engine:STATES]</code>
+    1. STOPPED
+    2. RUNNING
