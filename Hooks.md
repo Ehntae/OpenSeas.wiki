@@ -2,10 +2,20 @@
 
 ***
 
+Engine Hooks
+
 * EngineInit
-    * Trig: On Engine::initialise 
+    * Trig: On engine initialisation [Engine::initialise]
     * Args: None
 
 * EngineUpdate
-    * Trig: Each time Engine::update occurs
+    * Trig: Each engine update tick [Engine::update]
     * Args: None
+
+
+* EngineStateChange
+    * Trig: When the engine state changes [Engine::setState]
+    * Args: 
+        1. Previous state
+        2. Current state
+    
