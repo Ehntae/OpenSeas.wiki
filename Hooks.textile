@@ -1,10 +1,10 @@
-###  Here listed are all _(hopefully if I'm not a lazy twat)_ the engine-called events that can be hooked into.
+####  Here listed are all _(hopefully if I'm not a lazy twat)_ the engine-called events that can be hooked into.
 
 ***
 
 Engine Hooks
 
-* EngineInit
+* EngineInit"
     * Trig: On engine initialisation [Engine::initialise]
     * Args: None
 
@@ -16,6 +16,7 @@ Engine Hooks
 * EngineStateChange
     * Trig: When the engine state changes [Engine::setState]
     * Args: 
-        1. Previous state
-        2. Current state
+        1. [ENUM Engine:STATES](placeholder) : Previous state
+        2. [ENUM Engine:STATES](placeholder) : New state
     
+
