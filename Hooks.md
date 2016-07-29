@@ -32,3 +32,11 @@
 	</li>
 </ul>
 <br />
+
+
+<h5>EngineQuitting</h5>
+<ul>
+	<li>Trig: When engine begins quit procedure [Engine::Quit]</li>
+	<li>Args: None</li>
+</ul>
+<br />
